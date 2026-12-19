@@ -22,7 +22,7 @@ Bob explains how to fill the form, patient fills the form, and score is presente
 
 ## License
 
-The source code is licensed under [AGPL-3.0](LICENSE). Commercial licenses are available on request.
+The source code is licensed under [AGPL-3.0-only](LICENSE). Commercial licenses are available on request.
 
 ### Data attribution
 
